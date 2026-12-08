@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- CUSTOMIZE: Update page title, description, canonical URL, and social tags -->
+  <title>Projects — Alex Morgan Portfolio</title>
+  <meta name="description" content="Explore featured web projects by Alex Morgan, covering accessible design systems, civic data portals, transit tools, and editorial interfaces.">
+  <link rel="canonical" href="https://alexmorgan.example.com/projects.html">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Projects — Alex Morgan Portfolio">
+  <meta property="og:description" content="Explore featured web projects by Alex Morgan, covering accessible design systems, civic data portals, transit tools, and editorial interfaces.">
+  <meta property="og:image" content="https://alexmorgan.example.com/images/og-preview.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://alexmorgan.example.com/projects.html">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Projects — Alex Morgan Portfolio">
+  <meta name="twitter:description" content="Explore featured web projects by Alex Morgan, covering accessible design systems, civic data portals, transit tools, and editorial interfaces.">
+  <meta name="twitter:image" content="https://alexmorgan.example.com/images/og-preview.png">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="index.html">Alex Morgan</a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Projects Grid Section -->
+    <section class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="page-intro">
+          <h1 id="projects-heading">Selected projects</h1>
+          <p class="lead">
+            A collection of web applications and design systems built with semantic markup, strict color contrast, and keyboard-first interactions.
+          </p>
+        </div>
+
+        <!-- CUSTOMIZE: Replace project cards, descriptions, technologies, and repository/demo URLs -->
+        <ul class="bento-grid projects-catalog">
+          <li class="bento-card" id="project-beacon">
+            <article class="project-card">
+              <figure class="project-media">
+                <img
+                  src="images/project-design-system.svg"
+                  alt="UI preview of the Accessible Design System component tokens and contrast grid"
+                  width="640"
+                  height="400"
+                >
+                <figcaption>Color token matrix meeting WCAG AA and AAA contrast targets.</figcaption>
+              </figure>
+              <div class="project-body">
+                <h2>Beacon Design System</h2>
+                <p>
+                  Designed and documented 24 accessible UI primitives—including modals, accordions, and form controls—with automated contrast verification across light and dark palettes.
+                </p>
+                <ul class="tag-list" aria-label="Technologies used in Beacon Design System">
+                  <li>HTML5</li>
+                  <li>CSS3 Custom Properties</li>
+                  <li>ARIA 1.2</li>
+                  <li>Vanilla JS</li>
+                </ul>
+                <ul class="project-links">
+                  <li>
+                    <a href="https://github.com/alexmorgan-example/beacon-design-system" target="_blank" rel="noopener noreferrer">
+                      Beacon Design System source on GitHub
+                    </a>
+                  </li>
+                  <li>
+                    <a href="contact.html">Request Beacon Design System walkthrough</a>
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+          <li class="bento-card" id="project-transit">
+            <article class="project-card">
+              <figure class="project-media">
+                <img
+                  src="images/project-transit-map.svg"
+                  alt="Schematic diagram of the Accessible Transit Tracker route timeline"
+                  width="640"
+                  height="400"
+                >
+                <figcaption>Linear stop timeline built for screen reader announcements.</figcaption>
+              </figure>
+              <div class="project-body">
+                <h2>Puget Transit Tracker</h2>
+                <p>
+                  Lightweight commuter board presenting live arrival times in a keyboard-navigable route timeline, with polite live-region announcements when departures update.
+                </p>
+                <ul class="tag-list" aria-label="Technologies used in Puget Transit Tracker">
+                  <li>Semantic HTML</li>
+                  <li>CSS Grid</li>
+                  <li>ARIA Live Regions</li>
+                  <li>Fetch API</li>
+                </ul>
+                <ul class="project-links">
+                  <li>
+                    <a href="https://github.com/alexmorgan-example/puget-transit-tracker" target="_blank" rel="noopener noreferrer">
+                      Puget Transit Tracker source on GitHub
+                    </a>
+                  </li>
+                  <li>
+                    <a href="contact.html">Ask about Puget Transit Tracker architecture</a>
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+          <li class="bento-card" id="project-civic">
+            <article class="project-card">
+              <figure class="project-media">
+                <img
+                  src="images/project-civic-data.svg"
+                  alt="Bar chart and table preview from the Civic Open Data Portal"
+                  width="640"
+                  height="400"
+                  loading="lazy"
+                >
+                <figcaption>Synchronized chart and semantic data table views.</figcaption>
+              </figure>
+              <div class="project-body">
+                <h2>Civic Open Data Portal</h2>
+                <p>
+                  Municipal transparency tool enabling residents to filter annual city budgets with accessible data tables, descriptive captions, and zero-dependency SVG charts.
+                </p>
+                <ul class="tag-list" aria-label="Technologies used in Civic Open Data Portal">
+                  <li>HTML Tables</li>
+                  <li>Accessible SVG</li>
+                  <li>JavaScript</li>
+                  <li>WCAG 2.1 AA</li>
+                </ul>
+                <ul class="project-links">
+                  <li>
+                    <a href="https://github.com/alexmorgan-example/civic-open-data" target="_blank" rel="noopener noreferrer">
+                      Civic Open Data Portal source on GitHub
+                    </a>
+                  </li>
+                  <li>
+                    <a href="contact.html">Discuss civic data accessibility</a>
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </li>
+
+          <li class="bento-card" id="project-editorial">
+            <article class="project-card">
+              <figure class="project-media">
+                <img
+                  src="images/project-editorial-reader.svg"
+                  alt="Clean typography layout preview of the Semantic Editorial Reader"
+                  width="640"
+                  height="400"
+                  loading="lazy"
+                >
+                <figcaption>Long-form reading interface supporting 200% text scaling.</figcaption>
+              </figure>
+              <div class="project-body">
+                <h2>Semantic Editorial Reader</h2>
+                <p>
+                  Long-form publishing template tuned for comfortable line lengths, fluid <code>rem</code> typography, automatic dark-mode contrast, and complete print stylesheet support.
+                </p>
+                <ul class="tag-list" aria-label="Technologies used in Semantic Editorial Reader">
+                  <li>HTML5 Landmarks</li>
+                  <li>Fluid Typography</li>
+                  <li>Print CSS</li>
+                  <li>JSON-LD</li>
+                </ul>
+                <ul class="project-links">
+                  <li>
+                    <a href="https://github.com/alexmorgan-example/semantic-editorial-reader" target="_blank" rel="noopener noreferrer">
+                      Semantic Editorial Reader source on GitHub
+                    </a>
+                  </li>
+                  <li>
+                    <a href="contact.html">Inquire about editorial web design</a>
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Aside / Collaboration Note -->
+    <section class="section" aria-labelledby="audit-note-heading">
+      <div class="container">
+        <aside class="bento-card cta-banner">
+          <div class="cta-content">
+            <h2 id="audit-note-heading">Interested in an accessibility or performance review?</h2>
+            <p>
+              I collaborate with teams to audit existing front-end codebases, resolve WCAG 2.1 AA issues, and train developers on semantic markup.
+            </p>
+          </div>
+          <p class="cta-action">
+            <a class="btn btn-primary" href="contact.html">Schedule a project inquiry</a>
+          </p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <p>&copy; <time datetime="2026">2026</time> Alex Morgan. Built with semantic HTML5 and CSS Grid.</p>
+        <address class="footer-address">
+          <a href="mailto:hello@alexmorgan.example.com">hello@alexmorgan.example.com</a>
+          <span aria-hidden="true">·</span>
+          <span>Seattle, WA</span>
+        </address>
+      </div>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,5 @@
+# CUSTOMIZE: Replace https://alexmorgan.example.com with your live domain.
+User-agent: *
+Allow: /
+
+Sitemap: https://alexmorgan.example.com/sitemap.xml

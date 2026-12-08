@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- CUSTOMIZE: Update page title, description, canonical URL, and social tags -->
+  <title>Contact Alex Morgan — Get in Touch</title>
+  <meta name="description" content="Contact Alex Morgan via the accessible inquiry form, email, or GitHub and LinkedIn to discuss front-end engineering and accessibility work.">
+  <link rel="canonical" href="https://alexmorgan.example.com/contact.html">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Contact Alex Morgan — Get in Touch">
+  <meta property="og:description" content="Contact Alex Morgan via the accessible inquiry form, email, or GitHub and LinkedIn to discuss front-end engineering and accessibility work.">
+  <meta property="og:image" content="https://alexmorgan.example.com/images/og-preview.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://alexmorgan.example.com/contact.html">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact Alex Morgan — Get in Touch">
+  <meta name="twitter:description" content="Contact Alex Morgan via the accessible inquiry form, email, or GitHub and LinkedIn to discuss front-end engineering and accessibility work.">
+  <meta name="twitter:image" content="https://alexmorgan.example.com/images/og-preview.png">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="index.html">Alex Morgan</a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="page-intro">
+          <h1 id="contact-heading">Contact Alex Morgan</h1>
+          <p class="lead">
+            Have a project, accessibility audit, or engineering role in mind? Send a message using the form below or reach out directly.
+          </p>
+        </div>
+
+        <div class="bento-grid contact-bento">
+          <!-- Accessible Contact Form -->
+          <section class="bento-card bento-span-2" aria-labelledby="form-heading">
+            <h2 id="form-heading">Send a message</h2>
+            <p class="form-note">
+              All fields marked with <strong>(required)</strong> must be filled out before submitting.
+            </p>
+
+            <!-- Screen-reader polite status region for validation errors and submission success -->
+            <div
+              id="form-status"
+              class="form-status"
+              aria-live="polite"
+              aria-atomic="true"
+              tabindex="-1"
+            ></div>
+
+            <form id="contact-form" class="contact-form" action="#form-status" method="post">
+              <fieldset class="form-fieldset">
+                <legend>Your contact details</legend>
+
+                <div class="form-field">
+                  <label for="contact-name">
+                    Name <span class="required-badge">(required)</span>
+                  </label>
+                  <input
+                    id="contact-name"
+                    name="name"
+                    type="text"
+                    autocomplete="name"
+                    required
+                    aria-describedby="contact-name-hint contact-name-error"
+                  >
+                  <p id="contact-name-hint" class="field-hint">Enter your full name.</p>
+                  <p id="contact-name-error" class="field-error" hidden></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-email">
+                    Email <span class="required-badge">(required)</span>
+                  </label>
+                  <input
+                    id="contact-email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    required
+                    aria-describedby="contact-email-hint contact-email-error"
+                  >
+                  <p id="contact-email-hint" class="field-hint">Example: name@domain.com. Used only to reply to you.</p>
+                  <p id="contact-email-error" class="field-error" hidden></p>
+                </div>
+              </fieldset>
+
+              <fieldset class="form-fieldset">
+                <legend>Inquiry details</legend>
+
+                <div class="form-field">
+                  <label for="contact-subject">
+                    Subject <span class="required-badge">(required)</span>
+                  </label>
+                  <input
+                    id="contact-subject"
+                    name="subject"
+                    type="text"
+                    required
+                    aria-describedby="contact-subject-error"
+                  >
+                  <p id="contact-subject-error" class="field-error" hidden></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-message">
+                    Message <span class="required-badge">(required)</span>
+                  </label>
+                  <textarea
+                    id="contact-message"
+                    name="message"
+                    rows="6"
+                    required
+                    aria-describedby="contact-message-hint contact-message-error"
+                  ></textarea>
+                  <p id="contact-message-hint" class="field-hint">Share your project scope, timeline, or question (at least 10 characters).</p>
+                  <p id="contact-message-error" class="field-error" hidden></p>
+                </div>
+              </fieldset>
+
+              <button type="submit" class="btn btn-primary">Send message</button>
+            </form>
+          </section>
+
+          <!-- Direct Contact Details -->
+          <aside class="bento-card contact-details" aria-labelledby="direct-contact-heading">
+            <h2 id="direct-contact-heading">Other ways to connect</h2>
+            <!-- CUSTOMIZE: Replace email, location, and profile links -->
+            <address class="contact-address">
+              <p>
+                <strong>Email:</strong><br>
+                <a href="mailto:hello@alexmorgan.example.com">hello@alexmorgan.example.com</a>
+              </p>
+              <p>
+                <strong>Location:</strong><br>
+                Seattle, Washington, USA
+              </p>
+            </address>
+
+            <h3>Online profiles</h3>
+            <ul class="bullet-list">
+              <li>
+                <a href="https://github.com/alexmorgan-example" target="_blank" rel="noopener noreferrer">
+                  Alex Morgan on GitHub
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/alexmorgan-example" target="_blank" rel="noopener noreferrer">
+                  Alex Morgan on LinkedIn
+                </a>
+              </li>
+            </ul>
+
+            <h3>Response time</h3>
+            <p class="muted-text">
+              I typically reply within two business days.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <p>&copy; <time datetime="2026">2026</time> Alex Morgan. Built with semantic HTML5 and CSS Grid.</p>
+        <address class="footer-address">
+          <a href="mailto:hello@alexmorgan.example.com">hello@alexmorgan.example.com</a>
+          <span aria-hidden="true">·</span>
+          <span>Seattle, WA</span>
+        </address>
+      </div>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

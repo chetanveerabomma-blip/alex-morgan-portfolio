@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- CUSTOMIZE: Update page title, description, canonical URL, and social tags with your details -->
+  <title>Alex Morgan — Front-End Engineer &amp; Accessibility Specialist</title>
+  <meta name="description" content="Portfolio of Alex Morgan, a front-end engineer building fast, accessible, semantic web experiences that meet WCAG 2.1 AA standards.">
+  <link rel="canonical" href="https://alexmorgan.example.com/">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Alex Morgan — Front-End Engineer &amp; Accessibility Specialist">
+  <meta property="og:description" content="Portfolio of Alex Morgan, a front-end engineer building fast, accessible, semantic web experiences that meet WCAG 2.1 AA standards.">
+  <meta property="og:image" content="https://alexmorgan.example.com/images/og-preview.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://alexmorgan.example.com/">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Alex Morgan — Front-End Engineer &amp; Accessibility Specialist">
+  <meta name="twitter:description" content="Portfolio of Alex Morgan, a front-end engineer building fast, accessible, semantic web experiences that meet WCAG 2.1 AA standards.">
+  <meta name="twitter:image" content="https://alexmorgan.example.com/images/og-preview.png">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+
+  <!-- CUSTOMIZE: Update JSON-LD Person structured data with your name, URL, job title, and profiles -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Alex Morgan",
+      "url": "https://alexmorgan.example.com/",
+      "image": "https://alexmorgan.example.com/images/alex-morgan-portrait.svg",
+      "jobTitle": "Front-End Engineer & Accessibility Specialist",
+      "description": "Front-end engineer focused on semantic HTML, accessible design systems, and high-performance web applications.",
+      "email": "mailto:hello@alexmorgan.example.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Seattle",
+        "addressRegion": "WA",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://github.com/alexmorgan-example",
+        "https://www.linkedin.com/in/alexmorgan-example"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- CUSTOMIZE: Your name / brand mark -->
+      <a class="site-brand" href="index.html">Alex Morgan</a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Hero Section -->
+    <section class="section hero-section" aria-labelledby="hero-heading">
+      <div class="container hero-bento">
+        <article class="bento-card hero-intro">
+          <!-- CUSTOMIZE: Eyebrow, main headline, and short intro -->
+          <p class="eyebrow">Front-End Engineer &amp; Accessibility Specialist</p>
+          <h1 id="hero-heading">Building fast, inclusive interfaces with semantic web standards.</h1>
+          <p class="lead">
+            I am Alex Morgan, a Seattle-based developer crafting resilient design systems, civic web apps, and accessible user experiences that work for everyone.
+          </p>
+          <ul class="action-list">
+            <li><a class="btn btn-primary" href="projects.html">Explore featured projects</a></li>
+            <li><a class="btn btn-secondary" href="contact.html">Start a conversation</a></li>
+          </ul>
+        </article>
+
+        <figure class="bento-card hero-portrait">
+          <img
+            src="images/alex-morgan-portrait.svg"
+            alt="Minimalist geometric portrait illustration of Alex Morgan"
+            width="320"
+            height="320"
+          >
+          <figcaption>Alex Morgan — Front-End Engineer in Seattle, WA</figcaption>
+        </figure>
+
+        <aside class="bento-card hero-status" aria-labelledby="status-heading">
+          <h2 id="status-heading" class="card-title">Current availability</h2>
+          <p>
+            Open for select freelance accessibility audits and full-time front-end roles starting <time datetime="2027-01">January 2027</time>.
+          </p>
+          <ul class="meta-list">
+            <li><strong>Focus:</strong> WCAG 2.1 AA, HTML5, CSS Grid</li>
+            <li><strong>Location:</strong> Seattle, WA (Remote-friendly)</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Short Bio Section -->
+    <section class="section" aria-labelledby="bio-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="bio-heading">Approach &amp; short bio</h2>
+          <a class="section-link" href="about.html">Read full background and experience</a>
+        </div>
+        <div class="bento-grid bio-bento">
+          <article class="bento-card bio-wide">
+            <h3>Standards before complexity</h3>
+            <p>
+              Over the past six years, I have helped product teams replace brittle custom widgets with native HTML semantics, predictable keyboard navigation, and lean CSS architectures. Good accessibility is not an add-on—it improves SEO, performance, and maintainability at the same time.
+            </p>
+          </article>
+          <article class="bento-card">
+            <h3>100% keyboard tested</h3>
+            <p>
+              Every component I ship is verified with keyboard navigation, screen readers, 200% zoom, and reduced-motion preferences.
+            </p>
+          </article>
+          <article class="bento-card">
+            <h3>Zero-bloat performance</h3>
+            <p>
+              Progressive enhancement keeps core workflows fast on low-power devices and slow mobile connections.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Bento Grid -->
+    <section class="section" aria-labelledby="featured-projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="featured-projects-heading">Featured projects</h2>
+          <a class="section-link" href="projects.html">View all four projects</a>
+        </div>
+        <ul class="bento-grid projects-bento">
+          <li class="bento-card bento-span-2">
+            <article class="project-card">
+              <figure class="project-media">
+                <img
+                  src="images/project-design-system.svg"
+                  alt="UI preview of the Accessible Design System component tokens and contrast grid"
+                  width="640"
+                  height="400"
+                  loading="lazy"
+                >
+                <figcaption>Color token matrix meeting WCAG AA and AAA contrast targets.</figcaption>
+              </figure>
+              <div class="project-body">
+                <h3>Beacon Design System</h3>
+                <p>
+                  A framework-agnostic UI token library and semantic pattern kit engineered for 4.5:1+ contrast in light and dark modes.
+                </p>
+                <ul class="tag-list" aria-label="Technologies used in Beacon Design System">
+                  <li>HTML5</li>
+                  <li>CSS Custom Properties</li>
+                  <li>ARIA Authoring Practices</li>
+                </ul>
+                <p class="project-actions">
+                  <a href="projects.html#project-beacon">Read Beacon Design System case study</a>
+                </p>
+              </div>
+            </article>
+          </li>
+
+          <li class="bento-card">
+            <article class="project-card">
+              <figure class="project-media">
+                <img
+                  src="images/project-transit-map.svg"
+                  alt="Schematic diagram of the Accessible Transit Tracker route timeline"
+                  width="640"
+                  height="400"
+                  loading="lazy"
+                >
+                <figcaption>Linear stop timeline built for screen reader announcements.</figcaption>
+              </figure>
+              <div class="project-body">
+                <h3>Puget Transit Tracker</h3>
+                <p>
+                  Real-time bus and light-rail arrival board with polite live-region updates and zero horizontal scrolling at 320px.
+                </p>
+                <ul class="tag-list" aria-label="Technologies used in Puget Transit Tracker">
+                  <li>Vanilla JS</li>
+                  <li>ARIA Live Regions</li>
+                  <li>CSS Grid</li>
+                </ul>
+                <p class="project-actions">
+                  <a href="projects.html#project-transit">Read Puget Transit Tracker details</a>
+                </p>
+              </div>
+            </article>
+          </li>
+
+          <li class="bento-card">
+            <article class="project-card">
+              <figure class="project-media">
+                <img
+                  src="images/project-civic-data.svg"
+                  alt="Bar chart and table preview from the Civic Open Data Portal"
+                  width="640"
+                  height="400"
+                  loading="lazy"
+                >
+                <figcaption>Synchronized chart and semantic data table views.</figcaption>
+              </figure>
+              <div class="project-body">
+                <h3>Civic Open Data Portal</h3>
+                <p>
+                  Public municipal budget explorer pairing visual charts with accessible HTML tables and CSV exports.
+                </p>
+                <ul class="tag-list" aria-label="Technologies used in Civic Open Data Portal">
+                  <li>Semantic Tables</li>
+                  <li>SVG</li>
+                  <li>Web Standards</li>
+                </ul>
+                <p class="project-actions">
+                  <a href="projects.html#project-civic">Read Civic Open Data Portal details</a>
+                </p>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="bento-card cta-banner">
+          <div class="cta-content">
+            <h2 id="cta-heading">Need an accessible, fast web interface?</h2>
+            <p>
+              Whether you are launching a new product or auditing an existing application for WCAG 2.1 AA compliance, I would love to hear about your goals.
+            </p>
+          </div>
+          <p class="cta-action">
+            <a class="btn btn-primary" href="contact.html">Get in touch with Alex Morgan</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <!-- CUSTOMIZE: Update copyright holder and email -->
+        <p>&copy; <time datetime="2026">2026</time> Alex Morgan. Built with semantic HTML5 and CSS Grid.</p>
+        <address class="footer-address">
+          <a href="mailto:hello@alexmorgan.example.com">hello@alexmorgan.example.com</a>
+          <span aria-hidden="true">·</span>
+          <span>Seattle, WA</span>
+        </address>
+      </div>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

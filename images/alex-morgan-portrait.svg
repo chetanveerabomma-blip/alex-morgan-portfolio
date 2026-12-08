@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-labelledby="portrait-title">
+  <title id="portrait-title">Minimalist geometric portrait illustration of Alex Morgan</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0e7ff" />
+      <stop offset="100%" stop-color="#dbeafe" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" rx="24" fill="url(#bgGrad)" />
+  <circle cx="248" cy="72" r="28" fill="#1d4ed8" opacity="0.14" />
+  <path d="M72 288c0-48.6 39.4-88 88-88s88 39.4 88 88v32H72v-32z" fill="#1e3a8a" />
+  <circle cx="160" cy="126" r="52" fill="#1e40af" />
+  <circle cx="160" cy="126" r="38" fill="#bfdbfe" />
+  <path d="M126 112c8-20 28-28 48-24 14 3 24 13 28 24-10-6-22-9-38-9-16 0-28 3-38 9z" fill="#1e3a8a" />
+  <rect x="44" y="256" width="232" height="2" fill="#ffffff" opacity="0.25" />
+</svg>
